@@ -32,8 +32,10 @@ console.clear();
 for(let i in obj){ 
     // i ở đây chính là chuỗi 'name'
     console.log(i, obj[i]);
-    // vì vậy obj ko thể chấm gọi property đc vì nó đang đc xem là biến chuỗi.
-    // obj.'name' là sai
+    // vì vậy obj ko thể chấm gọi property đc vì property của nó đang là kiểu chuỗi.
+    // obj.'name' là sai mà phải là obj['name']
+    // có 2 cách gọi tên property trong biến chuỗi:
+    //      1 là chấm gọi thẳng tên property || 2 là chuỗi khớp với tên property.
 }
 
 /*

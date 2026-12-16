@@ -41,7 +41,7 @@ console.log('Splice: '+lang.splice(2, 3)); // xóa các phần tử bắt đầu
 console.log(lang.join('-'));
 
 //Chèn
-//lang.push('Ruby', 'Dart');
+lang.push('Ruby', 'Dart');
 console.log(lang.splice(0, 0, 'Python'));
 console.log(lang.join('-'));
 //Python được chèn lên đầu mảng
@@ -73,4 +73,7 @@ console.log('lang4: '+ lang4.join('-'));
 //
 //
 // Quy tắc nửa mở
+// -Vì tham số cuối cùng có ng dùng array.length cho tiện
+// Quy tắc này cho phép ta có thể lấy end - start 
+// để biết đc bao nhiêu phần tử bị xóa
 
