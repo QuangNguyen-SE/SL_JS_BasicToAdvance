@@ -40,8 +40,36 @@ for(let i in obj){
 
 /*
 - For-In nên dùng cho obj, bởi vì obj không phải là iterable
-- Tuy nhiên for-in có cái bẫy đó là nó không biết cái nào thực sự là của obj đó nên phải dùng hasOwn
+- Tuy nhiên for-in có cái bẫy đó là nó không biết cái nào thực sự là của obj đó nên phải dùng hasOwn()
 
 - For-Of nếu dùng với obj thì phải chuyển thành mảng trước, for-of đơn giản là duyệt từng ptu theo thứ tự
     - Trong obj không có index là số nên ko thể duyệt đc. 
 */
+
+// VIDU trường hợp bị nhầm thuộc tính của cha khi kế thừa
+console.clear();
+
+const animal = {
+    eat: true
+}
+
+const dog = Object.create(animal);
+dog.name = 'red';
+
+for (let key in dog) {
+  console.log(key);
+}
+// result: eats bark
+// Trong khi obj dog chỉ có 1 biến là bark;
+
+// VIDU 2: Nhầm thuộc tính của prototype khi kế thừa
+Object.prototype.hack = "ma doc";
+for(let key in {val: 0}){
+    console.log(key);
+}
+
+
+
+
+
+

@@ -28,9 +28,14 @@ console.log(myInfo['name']);
 console.log('Truoc khi tao 1 thuoc tinh moi:');
 console.log(myInfo);
 
-// Gán 1 key mới cho obj đã đc khai báo trước đó
+// 2 cách tạo 1 thuộc tính mới trong obj 
+// và thay đổi gtri thuộc tính cũng vậy luôn
+// Cách 1:
 myInfo.address = 'SaiGon';
+
+// Cách 2:
 myInfo['isHuman'] = true;
+
 console.log('Sau khi tao them thuoc tinh moi: ');
 console.log(myInfo);
 
